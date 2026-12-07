@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Davi_.Capas — capas personalizadas para músicas, artistas e DJs.">
+  <title>Davi_.Capas | Sua música, sua identidade</title>
+  <style>
+    :root{--bg:#090909;--panel:#141414;--panel2:#1b1b1b;--gold:#d6ad55;--gold2:#f4d58a;--muted:#aaa;--white:#f7f4ed}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#090909eF;border-bottom:1px solid #ffffff15;backdrop-filter:blur(12px)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:900;letter-spacing:1.5px;font-size:1.2rem}.brand span{color:var(--gold)}
+    .links{display:flex;gap:25px;color:#ddd;font-size:.92rem}.links a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--gold);border-radius:8px;padding:12px 19px;font-weight:800;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17120a;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .btn.outline{background:transparent;color:var(--gold2)}
+    .hero{padding:92px 0 76px;background:radial-gradient(ellipse at 80% 20%,#5a431b35,transparent 45%),linear-gradient(180deg,#101010,#090909)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--gold2);font-size:.78rem;font-weight:900;letter-spacing:3px;text-transform:uppercase}
+    h1{font-size:clamp(2.7rem,6vw,5.4rem);line-height:1.02;margin:17px 0 20px;letter-spacing:-2px}
+    h1 em{font-style:normal;color:var(--gold)}.lead{color:#c5c0b6;max-width:560px;font-size:1.08rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .art-stack{position:relative;min-height:365px;display:grid;place-items:center}
+    .cover{width:min(330px,75vw);aspect-ratio:1;border:1px solid #d6ad5580;box-shadow:0 25px 80px #000;display:flex;align-items:end;padding:25px;background:linear-gradient(145deg,#30230e,#090909 55%,#72521e);position:relative;overflow:hidden}
+    .cover:before{content:"";position:absolute;width:240px;height:240px;border:1px solid #f4d58a88;border-radius:50%;top:35px;left:45px;box-shadow:0 0 0 18px #d6ad5510,0 0 0 40px #d6ad550a}
+    .cover:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #f4d58a55;border-radius:50%;top:65px;left:75px}
+    .cover-text{position:relative;z-index:1}.cover-text small{letter-spacing:4px;color:var(--gold2)}.cover-text strong{display:block;font-size:2.1rem;line-height:1.05}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:2.2rem;margin:8px 0}.section-head p{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(160deg,#1b1b1b,#101010);border:1px solid #ffffff15;border-radius:14px;padding:25px}
+    .card.featured{border-color:#d6ad5590;box-shadow:0 0 35px #d6ad5510}
+    .card h3{margin:8px 0}.price{font-size:2rem;font-weight:900;color:var(--gold2);margin:15px 0}.price small{font-size:.85rem;color:var(--muted);font-weight:500}
+    .card p,.card li{color:#bbb;font-size:.94rem}.card ul{padding-left:19px;min-height:82px}
+    .tag{font-size:.72rem;letter-spacing:1px;color:var(--gold2);font-weight:900;text-transform:uppercase}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;border-left:2px solid var(--gold);background:#121212;border-radius:0 12px 12px 0}
+    .num{font-size:1.8rem;color:var(--gold);font-weight:900}.step p{color:var(--muted);margin-bottom:0}
+    .cta{background:linear-gradient(120deg,#2b2110,#111 65%);border:1px solid #d6ad554d;border-radius:18px;padding:45px;text-align:center}
+    .cta h2{font-size:2.2rem;margin:0 0 10px}.cta p{color:#c4bba8}
+    footer{border-top:1px solid #ffffff18;padding:25px 0;color:#888;font-size:.85rem}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.links{display:none}.hero{padding:65px 0 45px}.hero-grid{grid-template-columns:1fr;gap:20px}.art-stack{min-height:300px}.cards,.steps{grid-template-columns:1fr}.card ul{min-height:0}.cta{padding:30px 20px}section{padding:58px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">DAVI<span>_.</span>CAPAS</a>
+  <div class="links"><a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#contato">Contato</a></div>
+  <a class="btn" href="#contato">Fazer pedido</a>
+</nav></div></header>
+<main>
+  <section class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Design para sua música</div>
+      <h1>SUA MÚSICA.<br><em>SUA IDENTIDADE.</em></h1>
+      <p class="lead">Capas personalizadas para artistas, DJs e criadores que querem apresentar seus sons com estilo. Um visual marcante começa pela capa.</p>
+      <div class="actions"><a class="btn" href="#contato">Quero minha capa</a><a class="btn outline" href="#servicos">Ver serviços</a></div>
+    </div>
+    <div class="art-stack"><div class="cover"><div class="cover-text"><small>DAV I_.CAPAS • DESIGN</small><strong>SEU<br>SOM<br>EM DESTAQUE</strong></div></div></div>
+  </div></section>
+  <section id="servicos"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Escolha seu estilo</div><h2>Serviços e preços</h2><p>Opções iniciais para você apresentar seu projeto com personalidade. Combine os detalhes pelo WhatsApp.</p></div>
+    <div class="cards">
+      <article class="card"><div class="tag">Comece por aqui</div><h3>Capa simples</h3><div class="price">R$ 5 <small>/ capa</small></div><p>Uma arte direta para dar identidade ao seu lançamento.</p><ul><li>Design personalizado</li><li>Formato quadrado</li><li>Arquivo digital</li></ul><a class="btn outline order" data-product="Capa simples — R$ 5" href="#contato">Escolher</a></article>
+      <article class="card featured"><div class="tag">Mais destaque</div><h3>Capa premium</h3><div class="price">R$ 15 <small>/ capa</small></div><p>Uma composição com mais detalhes para destacar seu som.</p><ul><li>Conceito visual personalizado</li><li>Mais elementos e efeitos</li><li>Arquivo digital em alta qualidade</li></ul><a class="btn order" data-product="Capa premium — R$ 15" href="#contato">Escolher</a></article>
+      <article class="card"><div class="tag">Sob consulta</div><h3>Projeto especial</h3><div class="price">Vamos conversar</div><p>Para quem precisa de uma identidade visual diferente.</p><ul><li>Arte sob medida</li><li>Briefing pelo WhatsApp</li><li>Orçamento combinado antes</li></ul><a class="btn outline order" data-product="Projeto especial — orçamento" href="#contato">Pedir orçamento</a></article>
+    </div>
+  </div></section>
+  <section id="como-funciona"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sem complicação</div><h2>Como funciona</h2><p>Você explica sua ideia e a gente combina os detalhes antes de começar.</p></div>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h3>Conte sua ideia</h3><p>Envie o nome da música, artista e referências visuais.</p></div>
+      <div class="step"><div class="num">02</div><h3>Combine os detalhes</h3><p>Defina o estilo, o prazo e o valor antes da produção.</p></div>
+      <div class="step"><div class="num">03</div><h3>Receba sua arte</h3><p>Após a criação e aprovação, receba o arquivo digital combinado.</p></div>
+    </div>
+  </div></section>
+  <section id="contato"><div class="wrap"><div class="cta">
+    <div class="eyebrow">Vamos criar?</div><h2>Sua próxima capa começa aqui.</h2>
+    <p>Chame no WhatsApp para pedir sua arte ou tirar dúvidas.</p>
+    <a class="btn" id="whatsapp" href="#" target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+    <p style="font-size:.78rem;margin-top:18px;color:#958b78">Configure seu número no arquivo script.js antes de publicar.</p>
+  </div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Davi_.Capas. Todos os direitos reservados.</span><span>Design com identidade.</span></div></footer>
+<script src="script.js"></script>
+</body></html>
